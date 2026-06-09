@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="./favicon.png">
+
+</head>
+<body>
+    
+    <!-- lista de definicion -->
+    <dl>
+        <dt>Termino</dt>
+        <dd>Definición</dd>
+
+    </dl>
+
+    <!-- lista anidada -->
+    <ol>
+        <li>fideos
+            <ul>
+                <li>largos</li>
+                <li>cortos</li>
+            </ul>
+        </li>
+       
+    </ol>
+
+    <!-- enlaces internos, a una parte del html -->
+    <a href="#pie">Ir al pie de página</a>
+
+    <footer id="pie"></footer>
+
+    <!-- relativo a otro html -->
+    <a href="./contacto.html#formulario" target="_blank">Formulario de contacto</a>
+
+    <!-- Externo -->
+    <a href="https://www.google.com" target="_blank"> Google</a>
+
+
+    <!-- ------------------ FORM -->
+    <form action=""> <!--url a donde se envia el form-->
+        <!-- Ingreso de texto -->
+        <label for="nombre">Nombre</label> <!--Define formalmente el elemento -->
+        <input type="text" name="" id="nombre" required>
+        
+        <label for="correo">Ingrese su correo</label>
+        <input type="email" name="" id="correo" placeholder="ejemplo@mail.com" >
+        
+        <input type="number" name="" id="">
+        
+        <textarea name="" id="" cols="30" rows="10"></textarea>
+
+        <!-- controles de seleccion:  Value dato elegido -->
+            <!-- radio:solo 1 -->
+            <p>acepta términos y condiciones</p>
+            <label for="si">si</label>
+            <input type="radio" name="terminos" id="si" >
+            <label for="no">no</label>
+            <input type="radio" name="terminos" id="no">
+          
+            <!-- check: 1 o + -->
+            <p>Seleciones turno de preferencia</p>
+            <label for="dia">Día</label>
+            <input type="checkbox" name="turno" id="dia" >
+            <label for="noche">Noche</label>
+            <input type="checkbox" name="turno" id="noche">
+
+
+            <!-- menu desplegable -->
+            <p>Talle de campera</p>
+            <select name="talles">
+                <option value="L">Large</option>
+                <option value="M">Medium</option>
+                <option value="S">Small</option>
+            </select>
+
+            <!-- <fieldset> y <legend> -->
+            <fieldset>
+                <legend>Talle de remera</legend>
+                <select name="talles">
+                    <option value="L">Large</option>
+                    <option value="M">Medium</option>
+                    <option value="S">Small</option>
+                  </select>
+              </fieldset>
+        <br>
+        <br>
+        <!-- Botones -->
+        <input type="submit" value="Enviar formulario"/>
+        <input type="reset" value="Limpiar formulario"/>
+        
+    </form>
+
+
+
+    <!-- --------------- Tabla   -->
+    <table>  
+        <tr><!-- inicio de fila-->   
+            <td>Fila 1 - Columna 1</td>   
+            <td>Fila 1 - Columna 2</td>   
+            <td>Fila 1 - Columna 3</td>  
+        </tr><!-- cierre de fila -->  
+        
+        <tr><!-- inicio de otra fila-->   
+            <td>Fila 2 - Columna 1</td>   
+            <td>Fila 2 - Columna 2</td>   
+            <td>Fila 2 - Columna 3</td>  
+        </tr><!-- cierre de la segunda fila --> 
+    </table>
+
+</body>
+</html>
